@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:13:44-06:00",
+ "updated": "2027-01-01T13:49:09-06:00",
  "source": "https://socialsquares.org/DetroitLakesMN",
  "events": [
   {
@@ -22,6 +22,27 @@
    "venue": "Detroit Lakes Public Library",
    "url": "https://socialsquares.org/DetroitLakesMN/e/hfGqiZwUfds",
    "sort": "2027-01-07"
+  },
+  {
+   "title": "Storytime",
+   "when": "Thu, Jan 7 \u00b7 10:30 AM",
+   "venue": "Detroit Lakes Public Library",
+   "url": "https://suumer.dev/places/lakeagassiz-mn-library-detroit-lakes-public-library-3108",
+   "sort": "2027-01-07"
+  },
+  {
+   "title": "Baby Bounce",
+   "when": "Mon, Jan 11 \u00b7 10:30 AM",
+   "venue": "Detroit Lakes Public Library",
+   "url": "https://suumer.dev/places/lakeagassiz-mn-library-detroit-lakes-public-library-3108",
+   "sort": "2027-01-11"
+  },
+  {
+   "title": "Storytime",
+   "when": "Thu, Jan 14 \u00b7 10:30 AM",
+   "venue": "Detroit Lakes Public Library",
+   "url": "https://suumer.dev/places/lakeagassiz-mn-library-detroit-lakes-public-library-3108",
+   "sort": "2027-01-14"
   }
  ]
 }
